@@ -4,7 +4,6 @@
   <b>Threads that share work safely, with urgent items going first.</b><br>
   C | POSIX threads | Semaphores | Mutexes
 </p>
-
 <p align="center">
   <img src="docs/images/queues.svg" alt="Animation of producers adding items to an urgent queue and a normal queue, and consumers taking them out" width="100%">
 </p>

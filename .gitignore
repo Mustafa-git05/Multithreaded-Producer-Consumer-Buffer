@@ -1,0 +1,16 @@
+# Build output
+main
+*.exe
+*.o
+
+# Created when the program runs
+logged_events.txt
+
+# Editors
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
